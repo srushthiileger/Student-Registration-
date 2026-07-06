@@ -1,0 +1,137 @@
+/* frontend/src/App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+}
+
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* New Habit Row */
+.newHabit {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.newHabit input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.newHabit button {
+  padding: 10px 18px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.newHabit button:hover {
+  background: #1565c0;
+}
+
+/* Habit Card */
+.habit-card {
+  position: relative;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+.habit-card h3 {
+  margin-top: 0;
+}
+
+/* Streak */
+.streak {
+  font-size: 1.1rem;
+  color: orangered;
+  font-weight: bold;
+}
+
+/* Check In Button */
+.habit-card button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #1976d2;
+  color: white;
+  cursor: pointer;
+}
+
+.habit-card button:hover:not(:disabled) {
+  background: #1565c0;
+}
+
+.habit-card button:disabled {
+  background: #5ca96b;
+  cursor: not-allowed;
+}
+
+/* History Boxes */
+.history {
+  display: flex;
+  gap: 5px;
+  margin: 15px 0;
+}
+
+.day {
+  width: 32px;
+  height: 32px;
+  background: #e0e0e0;
+  color: gray;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.done {
+  background: #28a745;
+  color: white;
+}
+
+/* Delete Button */
+.delete {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  background: transparent !important;
+  color: gray !important;
+  padding: 0;
+}
+
+.delete:hover {
+  color: red !important;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .newHabit {
+    flex-direction: column;
+  }
+
+  .newHabit button {
+    width: 100%;
+  }
+
+  .history {
+    flex-wrap: wrap;
+  }
+}
